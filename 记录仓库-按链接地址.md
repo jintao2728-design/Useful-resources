@@ -3,9 +3,9 @@
 整理时间：2026-12-07，2026-12-14 更新。来源：`~/MEMORY.md`、`~/memory/people/`（作者页与索引）、`~/memory/2026-*.md`（每日日志）。按功能分 12 类，每类内按仓库链接字母序排列；只收录文件里明确写出 `作者/仓库名` 的条目。每条附一句话功能概述（中文）与状态：只记录 / 已安装 / 更新监控中。
 口径：以 MEMORY.md 里带“实核 ★”的条目为准的是正式记录；其余条目来自人物页/日志里留下的痕迹，个别仅问过功能、未正式收录的已剔除（playwright-mcp、copper-kicad-mcp、google-one-tools 三个）。
 
-共 70 个第三方记录仓库。
+共 76 个第三方记录仓库。
 
-分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（10）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（5）、逆向工程（6）、信息获取与网络（4）、文档与数据处理（2）、界面、主题与设计（3）、学习与参考（2）、绕过与风险类（5）、其他（3）。
+分类目录：嵌入式开发与调试（7）、ADC、传感器与硬件驱动（9）、EDA、CAD 与仿真（11）、AI 编程技能与工程方法（14）、MCP 服务器（数据与仪器）（7）、逆向工程（6）、信息获取与网络（5）、文档与数据处理（2）、界面、主题与设计（4）、学习与参考（2）、绕过与风险类（6）、其他（3）。
 
 ## 嵌入式开发与调试（7）
 
@@ -29,10 +29,10 @@
 - [timothyjager/JBC-Soldering-Controller](https://github.com/timothyjager/JBC-Soldering-Controller) — 用 ADS1118 做热电偶闭环的 DIY JBC 烙铁焊台。（只记录）
 - [wollewald/ADS1115_WE](https://github.com/wollewald/ADS1115_WE) — Arduino 的 ADS1115 库，RobTillaart 的备选。（只记录）
 
-## EDA、CAD 与仿真（10）
+## EDA、CAD 与仿真（11）
 
 - [aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) — 只读评审的 KiCad 设计评审技能包（11 个技能）：解析原理图/PCB/Gerber 重建电源树、验算无源网络、审计 ESD 与 EMC。（已安装）
-- [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（只记录）
+- [alplabai/signex](https://github.com/alplabai/signex) — Rust 写的开源 AI-first EDA：与主流 EDA 兼容的原理图与 PCB 编辑器。（更新监控中）
 - [hacer5417-cpu/Development-Board-Design-KiCad](https://github.com/hacer5417-cpu/Development-Board-Design-KiCad) — STM32F103C8Tx 开发板 KiCad 工程（原理图＋已布线 2 层 PCB），kicad-happy 的评审测试工程。（只记录）
 - [hminhphi/kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) — 用 AI agent 在 KiCad 里做完整 PCB 的技能包（8 个技能）：从规格到 Gerber 的标准作业程序，含 72 条真实板子踩坑沉淀的规则。（只记录）
 - [minrbook/boardproof-agent](https://github.com/minrbook/boardproof-agent) — 嘉立创 EDA 的 PCB 可信验证 Agent：8 层检查（ERC/DRC、ngspice 仿真、降额、爬电、I²R、变异自证、证据包），出六态放行结论；开发中，L7 未实现，昨日建仓 0 星。（只记录）
@@ -41,6 +41,7 @@
 - [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) — 纯 Rust 开源 CAE（计算机辅助工程），自带 MCP 服务器与 agent skill。（只记录）
 - [wzyn20051216/solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) — 驱动真实 SolidWorks 的 Skill＋MCP 工具包（机械 CAD 自动化）。（只记录）
 - [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EasyEDA 的 MCP agent（12 个受控工具，不暴露任意 JS 执行）。（更新监控中）
+- [zrecore/kicad-em-fdtd](https://github.com/zrecore/kicad-em-fdtd) — KiCad 的 3D FDTD 电磁仿真插件（Vulkan GPU）：板级场仿真出 S11 与场分布动画，带芯片天线 keepout 检查；macOS 原型阶段，Windows 未就绪。（更新监控中）
 
 ## AI 编程技能与工程方法（14）
 
@@ -59,12 +60,14 @@
 - [wshobson/agents](https://github.com/wshobson/agents) — 多宿主插件目录：93 插件/199 agents/185 skills，一份源＋生成器适配多家 agent 工具。（只记录）
 - [XiNian-dada/Fuck_My_Shit_Mountain](https://github.com/XiNian-dada/Fuck_My_Shit_Mountain) — 基于证据的 AI 代码审计 skill。（只记录）
 
-## MCP 服务器（数据与仪器）（5）
+## MCP 服务器（数据与仪器）（7）
 
 - [Am1r-codes/eeg-mcp](https://github.com/Am1r-codes/eeg-mcp) — 离线运动想象 EEG 分析实验（Imagery Lab）。（只记录）
+- [amahpour/rigol_dp832_mcp_server](https://github.com/amahpour/rigol_dp832_mcp_server) — Rigol DP832 可编程电源的 MCP 服务器：以太网 VISA 连接（基础款无 LAN，需 DP832A 或接口选件），局域网自动发现，三通道设置/输出/测量与 OCP/OVP 保护。（只记录）
 - [datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) — 让 AI 实时连接、管理 Jupyter Notebook 的 MCP 服务器，代码在沙箱里执行（本地或云端）。（只记录）
 - [enkhbold470/bci-mcp](https://github.com/enkhbold470/bci-mcp) — 实时脑机接口状态 MCP 服务器。（只记录）
 - [LGDiMaggio/mcp-motor-current-signature-analysis](https://github.com/LGDiMaggio/mcp-motor-current-signature-analysis) — 电机电流特征分析（MCSA）MCP 服务器：从定子电流频谱无创检测断条、偏心、匝间短路与轴承故障。（只记录）
+- [mabl/pyMSO5000](https://github.com/mabl/pyMSO5000) — Rigol MSO5000 示波器的 Python 客户端＋MCP 服务器：SCPI 定义从固件提取、调用先本地校验参数，走 VISA 控制通道/触发/测量/波形采集。（只记录）
 - [manaal007/Neural-BCI-Decoder-MCP](https://github.com/manaal007/Neural-BCI-Decoder-MCP) — EEG 解码示例（反面教材、仅作对照参考）。（只记录）
 
 ## 逆向工程（6）
@@ -76,10 +79,11 @@
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) — 带 Pattern Language 的十六进制编辑器，固件镜像/Flash 转储/协议抓包的字节流分析；无 MCP 接口。（只记录）
 - [zodiacon/TotalPE2](https://github.com/zodiacon/TotalPE2) — PE/ELF 文件查看器，Ghidra 的轻量补充。（只记录）
 
-## 信息获取与网络（4）
+## 信息获取与网络（5）
 
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Python 抓取框架＋自带 MCP 服务器与 Agent Skill，招牌是自适应元素追踪；绕 Cloudflare 类能力只讲风险、不给用法。（只记录）
 - [egc112/OpenWRT-egc-add-on](https://github.com/egc112/OpenWRT-egc-add-on) — OpenWrt 路由器附加脚本合集：WireGuard/OpenVPN 开关伴侣与故障切换看门狗、策略路由（PBR）、防 DNS/WAN 泄漏、OpenVPN 用户名密码与混淆、LuCI 版 WireGuard 搭建指南。（只记录）
+- [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) — 技能包（vpngate-home）：把 VPN Gate 公开志愿者节点做成日韩家宽出口的 Mihomo 订阅，JP+KR 双池筛选/测活/自动换班/保鲜，五种形态（机场合并/境外网关/海外直连/Cloudflare Worker 前置/Docker 网关）；需 Mihomo ≥1.19.34，志愿者节点不可信、重要账号勿走。（只记录）
 - [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) — 给 Muse 补 X（Twitter）搜索的 skill：借道本机 Grok Build CLI 的 x_search，需 SuperGrok/X Premium 或 XAI_API_KEY。（只记录）
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 给 AI agent 用的全网只读 CLI（X、Reddit、YouTube、GitHub、B站、小红书、V2EX、雪球等），零 API 费。（已安装）
 
@@ -88,10 +92,11 @@
 - [docling-project/docling](https://github.com/docling-project/docling) — 文档转结构化内容的工具：版面与阅读顺序模型、表格还原、内置 OCR，PDF/Office/图片/音频都可转。（已安装）
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把 PDF/Word/PPT/Excel/HTML/图片/音频等转成保留结构的 Markdown，供 LLM 消费。（已安装）
 
-## 界面、主题与设计（3）
+## 界面、主题与设计（4）
 
 - [Anarcadia/chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) — Antigravity 界面主题补丁：汉化与多套皮肤，支持热升级。（更新监控中）
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch 的官方 Agent Skills 配套库：3 插件 16 技能，教 agent 用 Stitch 远程 MCP 做界面设计与设计转代码（仅 Web 栈）。（只记录）
+- [Muziyue0/antigravity-launcher](https://github.com/Muziyue0/antigravity-launcher) — Windows 版 Antigravity 启动助手：借 Mihomo 内核建独立本地代理，启动前用官方 CLI 真实模型请求验证节点，运行中断连可切备用；Antigravity 出问题时的备选。（只记录）
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) — 等距插画风格的 agent 技能，可用于硬件图解。（只记录）
 
 ## 学习与参考（2）
@@ -99,9 +104,10 @@
 - [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) — 中文交互式电路学堂网站：57 节课、13 章，从电路基础到拆真实开发板，每节可拖动的仿真＋动画＋小题。（只记录）
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) — 《从零构建大语言模型》的配套代码库（Sebastian Raschka）。（只记录）
 
-## 绕过与风险类（5）
+## 绕过与风险类（6）
 
 - [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) — 本地代理/路由层：12 种 AI 编程工具接 61 家模型供应商；所谓"每月 1.3B+ 免费 token"是多家免费额度加总的营销数字，绕过验证类，只记录不安装不使用。（只记录）
+- [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — Antigravity「满血直通」部署套件（防截断规约/Hook/更新冻结）：改客户端环境与模型行为约束的绕过类工具，违反条款且账号有风险，只记录不安装不使用。（只记录）
 - [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) — 百度网盘不限速工具：本地中间人装根证书、改代理/改 hosts 伪造加速券；违反用户协议且危及整机 HTTPS 信任，只记录不安装不使用。（只记录）
 - [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) — 绕过 Google 桌面端强制跨设备二维码验证的 Chrome 扩展；绕过验证类，只记录不安装不使用。（只记录）
 - [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) — 跨平台 Google Antigravity 全客户端地区限制解锁工具（桌面端、agy CLI、VS Code 扩展、Remote SSH/WSL2），通过修改本地客户端实现；绕过地区限制类，只记录不安装不使用。（只记录）
